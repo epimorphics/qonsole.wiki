@@ -6,7 +6,7 @@ need to include.
 Qonsole is configured by passing a JSON data structure to the `qonsole.init()` call. Currently,
 this config object allows you to specify:
 
-### `elements` &ndash; available SPARQL end-points
+## `elements` &ndash; available SPARQL end-points
 
 The value of this config element is a JSON object, whose keys are short
 references to available endpoints and whose values are URLs. One `default` end-point
@@ -19,7 +19,7 @@ to be run against different specific SPARQL endpoints. Example:
     }
 ```
 
-### `prefixes` &ndash; shared list of pre-defined prefixes
+## `prefixes` &ndash; shared list of pre-defined prefixes
 
 The prefixes listed in this element will be added to each query, and may be
 selected on or off by a single click. The value is a JSON object, whose keys are the
@@ -40,7 +40,7 @@ prefix short-name, and whose values are URIs. Example:
     },
 ```
 
-### `queries` &ndash; pre-defined example queries
+## `queries` &ndash; pre-defined example queries
 
 This element defines the example queries that users can select run, or
 to base their own queries on. The value is a JSON array, each element of
